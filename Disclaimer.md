@@ -24,3 +24,5 @@ I do not want to start a debate about how fast Java is, in comparison to other l
 The parsing part is meant to be done, if changes are detected within the script-source (like a database) or a File or something and the Script is to be kept. The Script implementation is build to be executable from different sources. Which leads us to the Script:
 
 The Script is verry resource intensive in the memory department. It consists of a chain of instructions, in the form of <code>Consumer</code> instances, which define opperations on the Register. How fast this and efficient this realy is, has to be evaluated.
+
+So, how fast is this in total? Well, i don't know yet. I might aproach this, some time in the future, but for now, i just want to build this foundation. If it turns out to be totally slow or something, i will let you know.
