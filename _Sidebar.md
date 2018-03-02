@@ -4,8 +4,8 @@
  - [Script-World](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World)
    - [Parsing-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Parsing-Time)
    - [Run-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Run-Time)
- - [Functions](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions)
- - [Rules](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Rules)
+   - [Functions](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions)
+   - [Rules](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Rules)
 
 ---
 
