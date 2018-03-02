@@ -1,11 +1,11 @@
  - [Home](https://github.com/ThorbenKuck/Just-Another-Framework/wiki)
-   - [Disclaimer](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Disclaimer)
-   - [Idea](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Idea)
-   - [Script-World](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World)
-     - [Parsing-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Parsing-Time)
-     - [Run-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Run-Time)
-   - [Functions](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions)
-   - [Rules](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Rules)
+ - [Disclaimer](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Disclaimer)
+ - [Idea](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Idea)
+ - [Script-World](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World)
+   - [Parsing-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Parsing-Time)
+   - [Run-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Run-Time)
+ - [Functions](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions)
+ - [Rules](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Rules)
 
 ---
 
