@@ -9,7 +9,7 @@ This is not a completed Scripting language. Tho it has some pre build functions 
 If you just want any scripting language, do NOT use this. There are countless languages (like Javascript), that most likely will already do what you want them to do. This Framework is meant for one of two things:
 
  1) You want a verry close Scripting language, that basically "translates" your scripting language into Java code
- 2) No one can change your mind and you ABSOLUTELY want to create your own custom Scripting language that is unique to you.
+ 2) No one can change your mind and you ABSOLUTELY want to create your own custom Scripting language in Java, that is unique to you.
 
 For most other cases, there already is a Scripting language, that allows you to do, whatever it is, you want to do.
 
