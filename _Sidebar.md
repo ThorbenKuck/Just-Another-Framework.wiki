@@ -1,4 +1,4 @@
- - [Home]
+ - [Home](https://github.com/ThorbenKuck/Just-Another-Framework/wiki)
    - [Disclaimer](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Disclaimer)
    - [Idea](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Idea)
    - [Script-World](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World)
