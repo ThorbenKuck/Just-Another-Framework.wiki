@@ -2,7 +2,7 @@ The Idea of JAF is, simple: You define functions and rules, then you provide you
 
 So, this is a lot of input. Let me give you an example. By the way, i left out every Exception that might be thrown here. If you want to experience this Example with Exceptions and everything more in detail, this will come later.
 
-We start by defining our language. We could also start by defining the language, but i want to take this approach to make this example more understandable.
+We start by defining our raw script and build our language from there. We could also start by defining the language, but i want to take this approach to make this example more understandable.
 
 Our Script, looks like this:
 
