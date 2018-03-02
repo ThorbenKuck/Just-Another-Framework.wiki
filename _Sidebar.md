@@ -1,6 +1,7 @@
  - [Home](https://github.com/ThorbenKuck/Just-Another-Framework/wiki)
  - [Disclaimer](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Disclaimer)
  - [Idea](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Idea)
+   - [Expanded Example](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Expanded-Example)
  - [Script-World](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World)
    - [Parsing-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Parsing-Time)
    - [Run-Time](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Run-Time)
