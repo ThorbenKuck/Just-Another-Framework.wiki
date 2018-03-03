@@ -24,12 +24,12 @@ Parser parser = Parser.create();
 parser.add(new VariableInitializerRule());
 parser.add(new VariableDefinitionRule());
 parser.add(MathModule.getPackage());
-parser.add(new ExportFunction());
+parser.add(new ExportFunction(result));
 ```
 
 We basically define the pow function, which is located in the Math-Package. Also we define <code>var ...</code> (with <code>new VariableInitializerRule()</code>) and <code>... = ...</code> (with <code>new VariableDefinitionRule()</code>). Those rules and functions come from JAF itself, so no worries there. 
 
-The ExportFunction however is a custom function, which are explained in the Function section within Script-World. For now, everything that is important is, that we extract the calculated variable into Java-code.
+The ExportFunction however is a custom function, which are explained in the [Function](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions) section within Script-World. For now, everything that is important is, that we extract the calculated variable into Java-code.
 
 Now, we can create our Script. We do so, by stating:
 
@@ -74,4 +74,4 @@ script.setValue("x", "3");
 script.run();
 ```
 
-If we run this, we would see something, but to explain why, would require to define the export function. This is done in the next example. Basically, what happens here is, that this script gets executed with all 3 values of x.
+If we run this, we would see something, but to explain why, would require to define the export function. This is done in the next example. Basically, what happens here is, that this script gets executed with all 3 values of x. Click [here](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Expanded-Example), to see the expanded example.
