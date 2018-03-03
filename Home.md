@@ -13,6 +13,8 @@ JAF is an Base foundation for you, to create a Java-based Scripting language. It
  - Change the "signature" of your language in the style of an Strategy Pattern
  - Define functions and rules once in Java and dynamically change the parsed code.
 
+The diference to other Scripting languages is, that not the langauge defines the Possibilities, but the other way around. The only thing that is set in stone is, that functions look like this: [Anything](...). The Rest is up to you.
+
 You have every right, to create any language you want. Maybe you want to work only with rules, that describe the behaviour of your language, tho this might take a while to build. Or you like the idea of simply creating custom functions and adding those to be parsed. But note, that certain parts are more easy than other parts.
 
 However you imagine your language, this wiki guids you, to creating your own language.
