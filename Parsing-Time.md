@@ -15,6 +15,7 @@ For each line, he tries to:
  1) apply each Function you provided.
  2) apply each Rule you provided.
 
+
 1) If you provided Functions, which can found in the current Line, the Parser parses those Functions within the Line in form of an Tree, left to right, bottom to top. This has been explained a bit [here](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World).
 
 Each function that is evaluated, may check anything at compile time. For that, <code>Function#onParse(String[],
