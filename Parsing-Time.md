@@ -13,17 +13,16 @@ Then, the Parser has a Set of Line-Implementations, that he iterates over.
 For each line, he tries to:
 
  1) apply each Function you provided.
- 2) apply each Rule you provided.
+ 2) apply each Rule you provided.    
 
-
-1) If you provided Functions, which can found in the current Line, the Parser parses those Functions within the Line in form of an Tree, left to right, bottom to top. This has been explained a bit [here](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World).
+(1) If you provided Functions, which can found in the current Line, the Parser parses those Functions within the Line in form of an Tree, left to right, bottom to top. This has been explained a bit [here](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Script-World).
 
 Each function that is evaluated, may check anything at compile time. For that, <code>Function#onParse(String[],
  Parser, int)</code> is called. More details about Functions can be found [here](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions).
 
 Afterwards, the Function is added to the Execution-Script which is only an collection of Consumer<Register> types. The Function is wrapped in an consumer, which executes the function as provided at the right time.
 
-2) Any Rules that are provided, are applied. In Detail:
+(2) Any Rules that are provided, are applied. In Detail:
 
 All Rules are asked to accept the current Line in the order they where added.
 
