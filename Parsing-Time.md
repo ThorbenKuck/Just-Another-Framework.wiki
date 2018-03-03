@@ -1,8 +1,8 @@
 ## What is Parsing Time?
 
-Parsing Time is the time between the call of Parser#parse and the moment, where the Script is finished or an Exception is thrown. Basically, at parsing time, functions and rules are evaluated and applied according to your provided Script.
+Parsing Time is the time between the call of Parser#parse and the moment, where the Script is finished or an Exception is thrown. Basically, at parsing time, Functions and Rules are evaluated and applied according to your provided Script.
 
-At Parsing-Time, no real register is present. If you want to set variables anyway, you may do so by interacting with the parser, which is injected into the Function of the Rule you provided.
+At Parsing-Time, no real register is present. If you want to set variables anyway, you may do so by interacting with the parser, which is injected into the Functions or the Rules you provided.
 
 ## What exactly happens at Parsing Time?
 
