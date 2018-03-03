@@ -29,11 +29,17 @@ which mean, the tree looks like this:
 
 ```
         add
-        / \
        /   \
- subtract   pow
+      /     \
+  subtract  pow
   /  \      / \
  a    B    c   d
 ```
 
-As you see, the result (return value) is stored within an register-value, but the value is evaluated at runtime. This means, if you inject any variable, it will be injected correctly at runtime. See the [Runtime](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Run-Time)- or [Function](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions) section for more informations about this.
+As you see, the result (return value) is stored within an register-value, but the value is evaluated at runtime. This means, if you inject any variable, it will be injected correctly at runtime. See the [Runtime](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Run-Time)- or [Function](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions)-Section for more informations about this.
+
+Long storry short, at compile-time, function-calls are replaced with register values, that are beeing filled at runtime.
+
+If you want to pre-evaluate at parsing time, feel free to store variables within the parser and check against those. Just note however, that variables can be injected at runtime, which may hinder you on correctly checking at parsing time.
+
+Rules however are a bit different. Rules are parsed after the rules are parsed.
