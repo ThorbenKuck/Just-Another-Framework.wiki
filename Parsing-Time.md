@@ -40,13 +40,13 @@ At Parsing Time, any Rule and/or Function may interact with this Parser. The ins
 
 Most usefull interactions:
 
- - Parser#error(String)    
+ - <b>Parser#error(String)</b>    
    This Method stopps the Parser and lets the Parser throw an ParsingFailedException with your provided message, pointing to the line
- - Parser#freezeLinePointer
+ - <b>Parser#freezeLinePointer</b>    
    Stops the Parser from continue to the next Line and re evaluate the current Line in the next iteration.
- - Parser#setLinePointer(int)
+ - <b>Parser#setLinePointer(int)</b>    
    Sets the Parser to parse a specific line in the next iteration. Usefull for Loops
- - Parser#setVariable(String, String)
+ - <b>Parser#setVariable(String, String)</b>    
    This allows Functions and Rules to set certain Variables, that are not visible within the Script. Most usecases include: Error checking at Parsing-Time, Cross-Function/Rule-Communication
- - Parser#insert(Consumer<Register>)
+ - <b>Parser#insert(Consumer<Register>)</b>    
    Injects an Consumer into the Script at the current state.
