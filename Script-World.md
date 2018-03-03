@@ -1,1 +1,28 @@
-TODO
+Let's talk about the "Script World". The "Script World" is the "world" you create.
+
+The world consists of 2 Parts:
+
+ - Functions
+ - Rules
+
+Functions are like you imagine them. The Parser understands the syntax of it. It is any function in php, any function call in javascript or any method call in Java. For example:
+
+```
+add(a, b)
+```
+
+Those functions are parsed in an tree-order, left to right, bottom up. So, for this Example:
+
+```
+add(subtract(a, b), pow(c, d));
+```
+
+those function-calls are evaluated in the following order at parsing time:
+
+```
+F#subtract0 := subtract(a,b)
+F#pow1 := pow(c, d)
+F#add2 := add(F#subtract0, F#pow1)
+```
+
+As you see, the result (return value) is stored within an register-value, but the value is evaluated at runtime. This means, if you inject any variable, it will be injected correctly at runtime. See the [Runtime](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Run-Time)- or [Function](https://github.com/ThorbenKuck/Just-Another-Framework/wiki/Functions) section for more informations about this.
