@@ -42,15 +42,55 @@ Time was stopped for:
 
 ### Results:
 
-| Script-Creation | Script-Execution | Java-Execution  |
-| :-------------: |:---------:| :-------:|
-| 627 millis      | 22 millis | 1 millis |
-| 384 millis      | 15 millis | 1 millis |
-| 360 millis      | 8 millis  | 0 millis |
-| 239 millis      | 6 millis  | 0 millis |
-| 198 millis      | 7 millis  | 0 millis |
-| 217 millis      | 4 millis  | 0 millis |
-| 179 millis      | 5 millis  | 0 millis |
-| 193 millis      | 4 millis  | 0 millis |
-| 180 millis      | 5 millis  | 0 millis |
-| 191 millis      | 5 millis  | 1 millis |
+| Script-Creation | Script-Execution | Java-Execution |
+| :-------------: | :--------------: | :------------: |
+| 569 millis | 23 millis | 1 millis |
+| 447 millis | 13 millis | 0 millis |
+| 312 millis | 8 millis | 1 millis |
+| 201 millis | 7 millis | 0 millis |
+| 199 millis | 5 millis | 1 millis |
+| 292 millis | 7 millis | 0 millis |
+| 206 millis | 5 millis | 0 millis |
+| 184 millis | 4 millis | 0 millis |
+| 195 millis | 5 millis | 0 millis |
+| 183 millis | 5 millis | 0 millis |
+| 269 millis | 6 millis | 0 millis |
+| 260 millis | 4 millis | 0 millis |
+| 181 millis | 4 millis | 0 millis |
+| 186 millis | 5 millis | 0 millis |
+| 193 millis | 3 millis | 0 millis |
+| 180 millis | 5 millis | 0 millis |
+| 177 millis | 5 millis | 0 millis |
+| 185 millis | 5 millis | 0 millis |
+| 283 millis | 6 millis | 0 millis |
+| 310 millis | 5 millis | 0 millis |
+| 199 millis | 5 millis | 0 millis |
+| 175 millis | 4 millis | 0 millis |
+| 180 millis | 5 millis | 0 millis |
+| 186 millis | 5 millis | 0 millis |
+| 188 millis | 5 millis | 0 millis |
+| 193 millis | 3 millis | 0 millis |
+| 178 millis | 5 millis | 0 millis |
+| 177 millis | 5 millis | 0 millis |
+| 179 millis | 5 millis | 0 millis |
+| 184 millis | 5 millis | 0 millis |
+| 210 millis | 3 millis | 0 millis |
+| 176 millis | 5 millis | 0 millis |
+| 176 millis | 4 millis | 0 millis |
+| 180 millis | 4 millis | 0 millis |
+| 182 millis | 5 millis | 0 millis |
+| 178 millis | 5 millis | 0 millis |
+| 189 millis | 4 millis | 0 millis |
+| 178 millis | 5 millis | 0 millis |
+| 186 millis | 6 millis | 0 millis |
+| 195 millis | 4 millis | 0 millis |
+| 181 millis | 5 millis | 0 millis |
+| 187 millis | 3 millis | 0 millis |
+| 183 millis | 5 millis | 0 millis |
+| 176 millis | 5 millis | 0 millis |
+| 181 millis | 5 millis | 0 millis |
+| 177 millis | 5 millis | 0 millis |
+| 177 millis | 5 millis | 0 millis |
+| 182 millis | 4 millis | 0 millis |
+| 179 millis | 4 millis | 0 millis |
+| 180 millis | 5 millis | 0 millis |
