@@ -85,7 +85,7 @@ Before diving deeper, lets establish a base line. I did the following in java:
 ```java
 Parser parser = Parser.create();
 
-parser.add(PackageBuilder.get()
+parser.add(Package.build()
                 .add(new AddFunction())
                 .add(new SubtractFunction())
                 .add(new PowerFunction())
