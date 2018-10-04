@@ -26,7 +26,7 @@ Java equivalent:
 
     System.out.print();
 
-#### PrintFunction ("println")
+#### PrintLineFunction ("println")
 
 This functions prints out every argument, that is provided at [Run-Time][2]. Last output will always be a \n.
 
