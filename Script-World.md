@@ -8,7 +8,7 @@ The world consists of 2 Parts:
 I bring an example here. If you want to follow along, you need to add the following Package to your parser:
 
 ```java
-Package foundation = PackageBuilder.get()
+Package foundation = Package.build()
                 .add(new AddFunction())
                 .add(new SubtractFunction())
                 .add(new PowerFunction())
