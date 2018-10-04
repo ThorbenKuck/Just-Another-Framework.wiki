@@ -12,17 +12,17 @@ This functions prints out every argument, that is provided at [Run-Time][2]. Doe
 
 Exists the Script parsing, if no arguments are provided within the script.
 
-Type: [Function][1]    
-Parameters: At least 1    
-Use:
+**Type**: [Function][1]    
+**Parameters**: At least 1    
+**Use**:
 
     print("a", "b");
 
-Result:
+**Result**:
 
     ab
 
-Java equivalent:
+**Java equivalent**:
 
     System.out.print();
 
@@ -30,17 +30,17 @@ Java equivalent:
 
 This functions prints out every argument, that is provided at [Run-Time][2]. Last output will always be a \n.
 
-Type: [Function][1]    
-Parameters: non required    
-Use:
+**Type**: [Function][1]    
+**Parameters**: non required    
+**Use**:
 
     println("a", "b");
 
-Result:
+**Result**:
 
     ab\n
 
-Java equivalent:
+**Java equivalent**:
 
     System.out.println();
 
