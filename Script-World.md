@@ -184,6 +184,6 @@ Basically, what the script now did, is the same as above. But, because these 2 R
 (6): println([x])
 ```
 
-Which might look sort of right, but the VariableDefinitionRule expects the variable to be initilized (which means != Register.NULL_VALUE). At line 3, we try to set the variable and at line 4 we initilize it. Which results in line 5, that the variable is set again. Line 3 however results in this Exception, because at this point, we try to set the variable, but it will only be initialized one line later.
+Which might look sort of right, but the VariableDefinitionRule expects the variable to be initialized (which means != Register.NULL_VALUE). At line 3, we try to set the variable and at line 4 we initialize it. Which results in line 5, that the variable is set again. Line 3 however results in this Exception, because at this point, we try to set the variable, but it will only be initialized one line later.
 
-If you write your own functions, keep that in Mind. I provided those Functions (the VariableInitializationRule and the VariableDefinitionRule) seperatly, so that you might use either of those. You should compact your functions to the point, where it is nearly impossible to fuck things up.
+If you write your own functions, keep that in Mind. I provided those Functions (the VariableInitializationRule and the VariableDefinitionRule) separately, so that you might use either of those. You should compact your functions to the point, where it is nearly impossible to f*ck things up.
