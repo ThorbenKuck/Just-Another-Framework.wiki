@@ -38,7 +38,11 @@ System.out.println("x" + x);
 Time was stopped for:
  - Script-Creation (how long did it take to create the Script)
  - Script-Execution (how long did it take to run the Script)
- - Java-Code-Execution (how lon did java need for this)
+ - Java-Code-Execution (how long did java need for this)
+
+Everything ist stated directly within the main method, to compensate the method-call time requirement.
+
+The Test can be found [here][1]
 
 ### Results:
 
@@ -94,3 +98,5 @@ Time was stopped for:
 | 182 millis | 4 millis | 0 millis |
 | 179 millis | 4 millis | 0 millis |
 | 180 millis | 5 millis | 0 millis |
+
+  [1]: https://github.com/ThorbenKuck/Just-Another-Framework/blob/master/src/test/java/com/github/thorbenkuck/scripting/test/BenchmarkTest.java
