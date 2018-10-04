@@ -118,7 +118,7 @@ and the output was:
 Which is only logical, because our script now essentially becomes the following mathematical expression:
 
 ```
-x := (2-1) + (4^5)
+x := (3-2) + (4^5)
 ```
 
 Now, lets look at how the Parser approches those lines. The following shows, how those lines are parsed The number shows, what line the parser is looking at and how it changes.
