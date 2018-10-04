@@ -126,9 +126,9 @@ Now, lets look at how the Parser approches those lines. The following shows, how
 ```
 (1) var x = add(F#subtract0, pow(c,d)) // register for subtract is set
 (1) var x = add(F#subtract0, F#pow1)   // register for pow is set
-(1) var x = F#add2                     // register for pow is set
-(1) x = F#add2                         // var x is set to undefined
+(1) var x = F#add2                     // register for add is set
 (1) x                                  // x is set to the value of F#add2
+(1) x = F#add2                         // var x is set to undefined
 (2) println(x)                         // prints x
 ```
 
